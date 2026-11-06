@@ -83,7 +83,7 @@ st.markdown(
     """
 Zwei Fragen an **dieselbe Kostenmatrix**: Welches Fahrzeug fährt zu welchem Auftrag (**Zuordnung**), und in welcher Reihenfolge besucht ein Fahrzeug alle Orte (**Rundreise**)?
 Beide suchen eine Anordnung von n Dingen, und beide lassen sich durch Aufzählen aller Anordnungen lösen. Trotzdem gilt die Zuordnung als **leicht** (Klasse P, Ungarische Methode),
-die Rundreise als **schwer** (NP-schwer; ein Verfahren mit polynomialem Aufwand ist nicht bekannt). Die Demo zählt dazu **Zugriffe auf die Kostenmatrix** statt Sekunden und zeigt:
+die Rundreise als **schwer** (NP-schwer: unter P ≠ NP nicht polynomial lösbar). Die Demo zählt dazu **Zugriffe auf die Kostenmatrix** statt Sekunden und zeigt:
 **Die Klasse gehört zum Problem, nicht zum Verfahren.** Erstes Stück der Reihe Komplexitätsklassen (Wurzel); die Fall-Demos behandeln einzelne Anwendungen, hier steht ein Begriff im Mittelpunkt.
 
 Weiter unten: die Experimente **🔬 Wie weit kommt man mit einem Budget?**, **🔬 Wie weit ist die Zuordnung von der Rundreise?** und **🔬 Das Verfahren ist nicht das Problem**,
@@ -112,7 +112,7 @@ with st.expander("So lesen wir „Klasse“", expanded=True):
 1. **Entscheidungsfrage.** Klassen werden an Ja/Nein-Fragen definiert: „Gibt es eine Zuordnung mit Kosten höchstens K?“ bzw. „Gibt es eine Rundreise mit Kosten höchstens K?“. Die Optimierung ist die Suche nach dem kleinsten K.
 2. **Aufwand als Funktion der Größe.** Wie viele Schritte braucht das beste bekannte Verfahren bei n Orten? Hier ein Schritt = ein Lesezugriff auf die Kostenmatrix. **Polynomial** heißt: wie n², n³ (Klasse P). **Exponentiell** heißt: wie 2ⁿ oder n!.
 3. **Das Verfahren ist nicht das Problem.** Alle Zuordnungen aufzuzählen kostet n · n! Zugriffe, alle Rundreisen n · (n−1)!: beide wachsen faktoriell. Die Ungarische Methode umgeht den Baum und kommt für die Zuordnung mit höchstens n³ aus. Für die Rundreise ist kein solches Verfahren bekannt; das bekannte exakte Verfahren Held–Karp braucht Ordnung 2ⁿ · n² und bleibt exponentiell.
-4. **Vorsicht.** „NP-schwer“ ist eine Aussage unter der Annahme P ≠ NP, die bis heute unbewiesen ist. „Kein polynomiales Verfahren bekannt“ ist keine Aussage, dass es unmöglich ist.
+4. **Vorsicht.** Dass die Rundreise NP-schwer ist, ist bewiesen (Karp 1972); unbewiesen ist P ≠ NP, und nur unter dieser Annahme heißt NP-schwer „nicht polynomial lösbar“. „Kein polynomiales Verfahren bekannt“ ist keine Aussage, dass es unmöglich ist.
         """
     )
 
