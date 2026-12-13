@@ -99,7 +99,7 @@ Die Demo stellt zwei Fragen an **dieselbe Kostentabelle**: Welches Fahrzeug fäh
 
 Für die Zuordnung gibt es eine Abkürzung, die **Ungarische Methode**: Ihr Aufwand wächst nur so, als würde man die Größe mehrmals mit sich selbst malnehmen. Für die Rundreise ist keine solche Abkürzung bekannt; sie gilt als **NP-schwer**. Das heißt nicht „unmöglich“. Es heißt: Trotz langer Suche kennt man keine Abkürzung, und dass es keine gibt, ist nicht bewiesen. Die Demo zählt dazu, wie oft ein Verfahren in die Tabelle schaut, statt Sekunden zu messen.
 
-Die Klasse gehört zur Aufgabe, nicht zum Verfahren. Außerdem darf die billigste Zuordnung in mehrere kleine Runden zerfallen, die Rundreise nicht. Deshalb ist die Zuordnung nie teurer als die Rundreise, und der Abstand zeigt, was die Bedingung „nur eine einzige Runde“ kostet.
+Die Klasse gehört zur Aufgabe, nicht zum Verfahren. Außerdem darf die billigste Zuordnung in mehrere kleine Runden zerfallen, die Rundreise nicht. Deshalb ist die Zuordnung nie teurer als die Rundreise, und der Abstand zeigt, was die Bedingung „ein einziger Kreis“ kostet.
 
 [Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/zuordnung-rundreise-erklaert.html)
         """
